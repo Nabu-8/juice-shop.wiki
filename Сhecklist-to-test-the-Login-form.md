@@ -11,4 +11,5 @@
 11. Check that user is able to log in using registered email and password
 12. Check that user is not able to log in using registered email and wrong password
 13. Check that user is not able to log in using not registered email and password
+14. Check that user is able to log in using Google account
 
